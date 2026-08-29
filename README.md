@@ -27,3 +27,4 @@ scripts/ – Python implementations
 Gained hands-on experience in ML algorithms
 Understood data handling and preprocessing
 Built and evaluated predictive models
+Machine learning
